@@ -6,12 +6,10 @@ import { useRef } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import capturedCSS from "../styles/bookshop/pages/index.css?raw";
 import flightCSS from "../styles/bookshop/imported-flight.css?raw";
-import { readerCovers } from "../lib/bookshop/reader-covers";
+import { textbookCoverRows, textbookAtlas } from "../lib/bookshop/textbook-covers";
 import { sellers } from "../lib/bookshop/sellers";
 import { canRunBookFlight } from "../lib/bookshop/book-flight";
 import catalogueManifest from "../../public/bookshop/catalogue-data/manifest.json";
-
-const atlas = { url: "https://compass-and-collection.lovable.app/__l5e/assets-v1/64b9eff7-b094-45ef-a0ea-1c2a16e2ac80/readers-cover-atlas.webp" };
 
 export const Route = createFileRoute("/bookshop/")({
   head: () => bookshopHead({ path: "/bookshop", title: "Fresh Teacher’s Bookshop, Kampala | School books, novels and stationery online" }),
@@ -77,10 +75,10 @@ function Index() {
         <ImportedSectionWalkTheShelves />
         <div ref={coversRef} data-testid="book-cover-band" className="dr bg-(--r) gap-[18px] overflow-clip py-[34px]" aria-hidden="true">
           <div className="gap-[18px] w-max will-change-transform" id="d0">
-            {readerCovers.map(book => <img key={book.slug} src={book.url} alt="" loading="lazy" width="160" height="220" style={{ objectFit: "contain" }} />)}
+            {textbookCoverRows[0].map((cover, index) => <img key={index} src={cover.url} alt="" loading="lazy" width="160" height="220" style={{ objectFit: "contain" }} />)}
           </div>
           <div className="gap-[18px] ml-[-1000px] w-max will-change-transform" id="d1">
-            {[...readerCovers].reverse().map(book => <img key={book.slug} src={book.url} alt="" loading="lazy" width="160" height="220" style={{ objectFit: "contain" }} />)}
+            {textbookCoverRows[1].map((cover, index) => <img key={index} src={cover.url} alt="" loading="lazy" width="160" height="220" style={{ objectFit: "contain" }} />)}
           </div>
         </div>
         <ImportedSectionFromNewTaxiPark />
@@ -193,7 +191,7 @@ function ImportedSectionWINNERSstartHere() {
         const wallPath = "/bookshop/animations/winners-wall.js";
         const [renderer, wall] = await Promise.all([import(/* @vite-ignore */ flightPath), import(/* @vite-ignore */ wallPath)]);
         if (cancelled) return;
-        const scene = await renderer.flight(section, readerCovers.length ? Array.from({ length: 40 }, (_, i) => { const book = readerCovers[i % readerCovers.length]!; return [book.slug, book.title]; }) : wall.default, atlas.url);
+        const scene = await renderer.flight(section, wall.default, textbookAtlas.url);
         if (cancelled) { scene.dispose(); return; }
         controller.current = scene;
         // Do not jump back to the top if someone starts browsing before loading finishes.

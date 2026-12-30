@@ -244,3 +244,7 @@
 # Class resource category navigation
 - [x] Group Examinations and Holiday Packages with the other class resource categories and order the jump buttons in a grid.
 - [x] Verify all class destinations and category order across 17 class catalogs (19 tests); every jump scrolls correctly on Nursery, Primary, and Secondary pages at desktop and 360px phone sizes. Build checks pass.
+
+# Portable Bookshop textbook covers
+- [x] Save 42 unique Winners Bookshop homepage thumbnails and the 40-cover atlas as project-owned assets; replace both cover rows and the animation texture.
+- [x] Change the animated cover to Fresh Textbooks; desktop and 360px phone checks pass, all 44 row thumbnails load, 13 focused tests pass and build is OK. A full production export was not run.
