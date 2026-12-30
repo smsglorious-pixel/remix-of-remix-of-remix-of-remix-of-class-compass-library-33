@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "4a0fb172-a815-4485-bb38-3a0978c2e193",
-  "project_id": "8d699bde-008b-4c1f-85df-8f06ab0d25e8",
-  "url": "/__l5e/assets-v1/4a0fb172-a815-4485-bb38-3a0978c2e193/textbook-cover-39.jpg",
-  "r2_key": "a/v1/8d699bde-008b-4c1f-85df-8f06ab0d25e8/4a0fb172-a815-4485-bb38-3a0978c2e193/textbook-cover-39.jpg",
-  "original_filename": "textbook-cover-39.jpg",
-  "size": 12635,
   "content_type": "image/jpeg",
-  "created_at": "2026-12-30T07:01:10Z"
+  "created_at": "2026-12-30T07:01:10Z",
+  "original_filename": "textbook-cover-39.jpg",
+  "project_id": "638e04c9-4dc0-4810-824a-f0e63d52fe0e",
+  "r2_key": "a/v1/638e04c9-4dc0-4810-824a-f0e63d52fe0e/4a0fb172-a815-4485-bb38-3a0978c2e193/textbook-cover-39.jpg",
+  "size": 12635,
+  "url": "/__l5e/assets-v1/4a0fb172-a815-4485-bb38-3a0978c2e193/textbook-cover-39.jpg",
+  "version": 1
 }
