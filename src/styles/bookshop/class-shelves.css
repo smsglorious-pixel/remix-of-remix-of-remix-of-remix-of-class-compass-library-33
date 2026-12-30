@@ -1,10 +1,8 @@
 .bookshop-class-shelves{color:var(--foreground);padding:0;background:var(--background)}
-.bookshop-class-shelves .bookshop-shelf-heading{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;margin:0 auto;padding:20px 12px 28px}
-.bookshop-class-shelves h1{font-size:clamp(22px,3.5vw,40px);line-height:1.15;margin:0;letter-spacing:-.03em}
-.bookshop-class-shelves .bookshop-shelf-heading a{font-size:14px;font-weight:600;text-decoration:underline;min-height:32px;display:inline-flex;align-items:center}
 .bookshop-class-shelves .bookshop-bookcase{position:relative;isolation:isolate;overflow:clip;min-height:calc(100svh - var(--hh,116px))}
 .bookshop-class-shelves nav{display:flow-root;padding:0 12px 12px}
-.bookshop-class-shelves .bookshop-shelf-instruction{margin:6px auto 8px;padding:0 12px;text-align:center;font-size:18px;line-height:1.2;font-weight:600;letter-spacing:0}
+.bookshop-class-shelves .bookshop-shelf-instruction{margin:6px auto 8px;padding:0 12px;text-align:center;font-family:var(--font-handwriting);font-size:18px;line-height:1.2;font-weight:600;letter-spacing:0}
+@media(max-width:540px){.bookshop-class-shelves .bookshop-shelf-instruction{margin-block:3px 6px;font-size:17px}}
 .bookshop-class-shelves .bookshop-shelf-layout{display:flex;flex-direction:column;gap:8px}
 .bookshop-class-shelves .bookshop-shelves-wide{display:none}
 .bookshop-class-shelves .bookshop-glass-row{display:block;width:min(94%,560px,calc((100svh - var(--hh,116px) - 170px)*.60));margin-inline:auto}

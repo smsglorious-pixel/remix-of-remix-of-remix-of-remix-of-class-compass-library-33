@@ -39,7 +39,7 @@ export function BookshopClassShelves() {
       void audio.play().catch(() => {});
     }
   };
-  return <section id="class" className="bookshop-class-shelves" data-testid="bookshop-class-shelves" data-ready={ready} data-open={open} aria-labelledby="bookshop-class-title">
+  return <section id="class" className="bookshop-class-shelves" data-testid="bookshop-class-shelves" data-ready={ready} data-open={open} aria-label="Shop books by class">
     <style>{styles}</style>
     <div className="bookshop-bookcase">
       {!settled && <div className={`bookshop-entrance${open ? ' is-open' : ''}`}>
@@ -67,10 +67,6 @@ export function BookshopClassShelves() {
           </div>)}
         </div>)}
       </nav>
-    </div>
-    <div className="bookshop-shelf-heading">
-      <h1 id="bookshop-class-title">Which class are you buying for?</h1>
-      <Link to="/bookshop/shop" search={{ page: 1 }}>Browse everything</Link>
     </div>
   </section>;
 }

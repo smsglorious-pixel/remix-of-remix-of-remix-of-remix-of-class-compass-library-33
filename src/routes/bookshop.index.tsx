@@ -163,12 +163,12 @@ function BookshopTextbookAnimation() {
       <section ref={flightRef} id="fl3" data-testid="textbook-animation" className={active ? "fl3 go3" : "fl3"} aria-label="The shop in one book">
         <div className="flight-fallback sec in mx-auto max-w-[1320px] text-center">
           <h2>Fresh Textbooks</h2>
-          <p>The whole shop in one book.</p>
+          <p>Scroll to see Fresh Magic 🪄✨️</p>
         </div>
         <div className="fp">
           <div className="fc fc1" id="fc1"><div className="in mx-auto max-w-[1320px] text-center">
             <h2>Fresh Textbooks</h2>
-            <p>Scroll, and watch it open</p>
+            <p>Scroll to see Fresh Magic 🪄✨️</p>
           </div></div>
           <canvas aria-hidden="true" />
           <div className="fc fc2"><h2>and the whole shop flies out</h2></div>

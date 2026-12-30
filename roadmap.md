@@ -258,3 +258,8 @@
 # Bookshop entrance refinement
 
 - [x] Remove the red shelf background and move the heading below the shelves; doors fill the first screen edge to edge below the top bar. Desktop and 360×575 phone entry, all 17 classes, class navigation and preserved Readers carousel pass; 12 focused tests and build checks pass.
+
+# Bookshop shelf handoff
+- [x] Match the Library instruction font, remove the heading below the shelves, and update the animation subtext.
+- [x] Verify desktop and 360px phone appearance, fallback and active animation captions; 12 focused tests pass and build is OK.
+- [ ] Fit the opened fallback book title, price and button (waiting for a screenshot identifying the book; current animation fallback has no button).
