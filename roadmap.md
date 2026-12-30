@@ -234,3 +234,9 @@
 - [x] Add shared page and eight-item catalog ad slots; exclude legal pages and preserve preview safeguards.
 - [x] Verify focused tests (46 Bookshop tests and 13 ad tests), rendered desktop/phone pages and the latest build checks; metadata, inline/page placements and legal exclusions pass.
 - [ ] Configure the final public address and verify live ads after production deployment (waits on the owner’s address and deployment).
+
+# Selective ad timing and spacing
+- [x] Request the document action ad immediately; keep lower and catalog ads scroll-triggered.
+- [x] Use six-item catalog spacing and one trailing ad for lists of up to six items.
+- [x] Mount the homepage ad on door opening; 70 focused tests and browser door/session checks pass, with a clean build.
+- [ ] Measure live ad delivery and earnings after deployment (requires production traffic and AdSense reporting).
