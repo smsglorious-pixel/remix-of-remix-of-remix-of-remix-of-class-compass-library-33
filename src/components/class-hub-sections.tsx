@@ -71,7 +71,7 @@ export function ClassHubSections({ data }: { data: ClassHubData }) {
 
     {groups.length > 1 && <nav className="class-sections__jump" aria-label="Jump to a section">
       {groups.map(({ key, label, tone, icon: Icon }) => <a key={key} href={`#${key}`} data-tone={tone}>
-        <Icon size={18} aria-hidden="true" />{label}
+        <Icon size={18} aria-hidden="true" /><span>{label}</span>
       </a>)}
     </nav>}
 
