@@ -1,3 +1,4 @@
+import { BookshopClassShelves } from '@/components/bookshop/class-shelves';
 import { bookshopHead } from '@/lib/bookshop/seo';
 import type { CSSProperties } from "react";
 import { useState } from "react";
@@ -70,7 +71,7 @@ function Index() {
       <style>{capturedCSS}</style>
     <style>{"@layer imported-inline{@media(max-width:767px){[data-import-mobile-style=\"0\"]{transform:none!important;}}}"}</style>
       <main id="main">
-        <ImportedSectionWhichClassAreYou />
+        <BookshopClassShelves />
         <BookshopTextbookAnimation />
         <ImportedSectionWalkTheShelves />
         <div ref={coversRef} data-testid="book-cover-band" className="dr bg-(--r) gap-[18px] overflow-clip py-[34px]" aria-hidden="true">
@@ -176,40 +177,6 @@ function BookshopTextbookAnimation() {
         </div>
       </section>
     </>
-  );
-}
-
-function ImportedSectionWhichClassAreYou() {
-  return (
-    <section className="sec in mx-auto max-w-[1320px]" id="class">
-      <div className="hd2 items-end flex-wrap gap-y-[10px] gap-x-[24px] justify-between">
-        <h1 className="text-[clamp(28px,3.5vw,46px)]">Which class are you buying for?</h1>
-        <Link className="font-semibold min-h-[44px]" to="/bookshop/shop" search={{ page: 1 }}>Browse everything</Link>
-      </div>
-      <div className="lad items-end [@media(max-width:760px)]:grid-cols-[repeat(5,1fr)]">
-        <Link className="flex-1 flex-col font-extrabold tracking-[-0.03em]" style={{ "--k": "0", "--c": "#FFC629", "--t": "#0B1F4B" } as CSSProperties} to="/bookshop/shop/nursery" search={{ class: "Baby", page: 1 }}>Baby</Link>
-        <Link className="flex-1 flex-col font-extrabold tracking-[-0.03em]" style={{ "--k": "1", "--c": "#FFC629", "--t": "#0B1F4B" } as CSSProperties} to="/bookshop/shop/nursery" search={{ class: "Middle", page: 1 }}>Middle</Link>
-        <Link className="flex-1 flex-col font-extrabold tracking-[-0.03em]" style={{ "--k": "2", "--c": "#FFC629", "--t": "#0B1F4B" } as CSSProperties} to="/bookshop/shop/nursery" search={{ class: "Top", page: 1 }}>Top</Link>
-        <Link className="flex-1 flex-col font-extrabold tracking-[-0.03em]" style={{ "--k": "3", "--c": "#5148E0", "--t": "#fff" } as CSSProperties} to="/bookshop/shop/primary" search={{ class: "P1", page: 1 }}>P1</Link>
-        <Link className="flex-1 flex-col font-extrabold tracking-[-0.03em]" style={{ "--k": "4", "--c": "#5148E0", "--t": "#fff" } as CSSProperties} to="/bookshop/shop/primary" search={{ class: "P2", page: 1 }}>P2</Link>
-        <Link className="flex-1 flex-col font-extrabold tracking-[-0.03em]" style={{ "--k": "5", "--c": "#5148E0", "--t": "#fff" } as CSSProperties} to="/bookshop/shop/primary" search={{ class: "P3", page: 1 }}>P3</Link>
-        <Link className="flex-1 flex-col font-extrabold tracking-[-0.03em]" style={{ "--k": "6", "--c": "#5148E0", "--t": "#fff" } as CSSProperties} to="/bookshop/shop/primary" search={{ class: "P4", page: 1 }}>P4</Link>
-        <Link className="flex-1 flex-col font-extrabold tracking-[-0.03em]" style={{ "--k": "7", "--c": "#5148E0", "--t": "#fff" } as CSSProperties} to="/bookshop/shop/primary" search={{ class: "P5", page: 1 }}>P5</Link>
-        <Link className="flex-1 flex-col font-extrabold tracking-[-0.03em]" style={{ "--k": "8", "--c": "#5148E0", "--t": "#fff" } as CSSProperties} to="/bookshop/shop/primary" search={{ class: "P6", page: 1 }}>P6</Link>
-        <Link className="flex-1 flex-col font-extrabold tracking-[-0.03em]" style={{ "--k": "9", "--c": "#5148E0", "--t": "#fff" } as CSSProperties} to="/bookshop/shop/primary" search={{ class: "P7", page: 1 }}>P7</Link>
-        <Link className="flex-1 flex-col font-extrabold tracking-[-0.03em]" style={{ "--k": "10", "--c": "#E3173E", "--t": "#fff" } as CSSProperties} to="/bookshop/shop/secondary" search={{ class: "S1", page: 1 }}>S1</Link>
-        <Link className="flex-1 flex-col font-extrabold tracking-[-0.03em]" style={{ "--k": "11", "--c": "#E3173E", "--t": "#fff" } as CSSProperties} to="/bookshop/shop/secondary" search={{ class: "S2", page: 1 }}>S2</Link>
-        <Link className="flex-1 flex-col font-extrabold tracking-[-0.03em]" style={{ "--k": "12", "--c": "#E3173E", "--t": "#fff" } as CSSProperties} to="/bookshop/shop/secondary" search={{ class: "S3", page: 1 }}>S3</Link>
-        <Link className="flex-1 flex-col font-extrabold tracking-[-0.03em]" style={{ "--k": "13", "--c": "#E3173E", "--t": "#fff" } as CSSProperties} to="/bookshop/shop/secondary" search={{ class: "S4", page: 1 }}>S4</Link>
-        <Link className="flex-1 flex-col font-extrabold tracking-[-0.03em]" style={{ "--k": "14", "--c": "#0B1F4B", "--t": "#fff" } as CSSProperties} to="/bookshop/shop/alevel" search={{ page: 1 }}>S5–6</Link>
-      </div>
-      <div className="lk flex-wrap font-medium gap-y-[8px] gap-x-[24px] mt-[18px]">
-        <Link to="/bookshop/shop/nursery" search={{ page: 1 }}><i className="mr-[8px] [vertical-align:-1px]" style={{ "--c": "#FFC629" } as CSSProperties} />Nursery</Link>
-        <Link to="/bookshop/shop/primary" search={{ page: 1 }}><i className="mr-[8px] [vertical-align:-1px]" style={{ "--c": "#5148E0" } as CSSProperties} />Primary</Link>
-        <Link to="/bookshop/shop/secondary" search={{ page: 1 }}><i className="mr-[8px] [vertical-align:-1px]" style={{ "--c": "#E3173E" } as CSSProperties} />O' Level</Link>
-        <Link to="/bookshop/shop/alevel" search={{ page: 1 }}><i className="mr-[8px] [vertical-align:-1px]" style={{ "--c": "#0B1F4B" } as CSSProperties} />A' Level</Link>
-      </div>
-    </section>
   );
 }
 

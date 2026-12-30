@@ -181,7 +181,7 @@
 - [ ] Owner review of legal wording before production deployment (requires the owner's review and applicable legal advice).
 
 # Bookshop
-- [ ] Replace only the Bookshop doors and arrow with the my-msg.co/wow reference and verify entrance opening on desktop and phone.
+- [ ] Replace Bookshop class buttons with glass shelves, Library class covers, and the en.ujalanewsuk.com doors and arrow; verify entry, class links, sound and phone/desktop appearance.
 - [x] Add Library-style glass shelves, category menus, book listings, details and bottom navigation from Nursery to Tertiary.
 - [x] Fix duplicated Bookshop class prefixes; nine focused tests pass. Desktop and 360px phone checks pass for class/category/details navigation, refresh, list/search state, dark theme and Library return; all 17 class menus show five categories. Publishing addresses are included; a full production export was not run.
 - [ ] Replace clearly labelled examples with real stock, covers and prices (waits on owner's catalog); sales remain unavailable.
