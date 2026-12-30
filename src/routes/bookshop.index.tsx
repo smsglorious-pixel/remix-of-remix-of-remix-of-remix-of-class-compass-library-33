@@ -6,7 +6,8 @@ import { useRef } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import capturedCSS from "../styles/bookshop/pages/index.css?raw";
 import flightCSS from "../styles/bookshop/imported-flight.css?raw";
-import { textbookCoverRows, textbookAtlas } from "../lib/bookshop/textbook-covers";
+import { readerCovers } from "../lib/bookshop/reader-covers";
+import { textbookAtlas } from "../lib/bookshop/textbook-covers";
 import { sellers } from "../lib/bookshop/sellers";
 import { canRunBookFlight } from "../lib/bookshop/book-flight";
 import catalogueManifest from "../../public/bookshop/catalogue-data/manifest.json";
@@ -75,10 +76,10 @@ function Index() {
         <ImportedSectionWalkTheShelves />
         <div ref={coversRef} data-testid="book-cover-band" className="dr bg-(--r) gap-[18px] overflow-clip py-[34px]" aria-hidden="true">
           <div className="gap-[18px] w-max will-change-transform" id="d0">
-            {textbookCoverRows[0].map((cover, index) => <img key={index} src={cover.url} alt="" loading="lazy" width="160" height="220" style={{ objectFit: "contain" }} />)}
+            {readerCovers.map(book => <img key={book.slug} src={book.url} alt="" loading="lazy" width="160" height="220" style={{ objectFit: "contain" }} />)}
           </div>
           <div className="gap-[18px] ml-[-1000px] w-max will-change-transform" id="d1">
-            {textbookCoverRows[1].map((cover, index) => <img key={index} src={cover.url} alt="" loading="lazy" width="160" height="220" style={{ objectFit: "contain" }} />)}
+            {[...readerCovers].reverse().map(book => <img key={book.slug} src={book.url} alt="" loading="lazy" width="160" height="220" style={{ objectFit: "contain" }} />)}
           </div>
         </div>
         <ImportedSectionFromNewTaxiPark />
