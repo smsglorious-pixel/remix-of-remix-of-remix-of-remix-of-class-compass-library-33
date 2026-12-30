@@ -249,3 +249,8 @@
 - [x] Save 42 unique Winners Bookshop homepage thumbnails and the 40-cover atlas as project-owned assets; use the atlas for the animated scroll book only.
 - [x] Change the animated cover to Fresh Textbooks; desktop and 360px phone checks pass, all 44 row thumbnails load, 13 focused tests pass and build is OK. A full production export was not run.
 - [x] Restore the original Readers horizontal carousel; desktop and 360px phone checks confirm all 50 Readers thumbnails load and the separate animation activates with the saved textbook atlas. Seven focused cover tests pass and build is OK.
+
+# Bookshop class-first homepage
+
+- [x] Remove the old welcome area, put classes first and retain the standalone Fresh Textbooks animation.
+- [x] Check desktop and phone class visibility, scrolling animation and original Readers carousel.

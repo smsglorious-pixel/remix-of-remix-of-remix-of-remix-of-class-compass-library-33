@@ -11,7 +11,7 @@ describe("portable textbook thumbnails", () => {
   it("owns the covers and atlas in this project rather than hotlinking the source", () => {
     const assets = [...textbookCoverRows.flat(), textbookAtlas];
     for (const asset of assets) {
-      expect(asset.project_id).toBe("8d699bde-008b-4c1f-85df-8f06ab0d25e8");
+      expect(asset.project_id).toBe("638e04c9-4dc0-4810-824a-f0e63d52fe0e");
       expect(asset.url.startsWith("/__l5e/assets-v1/")).toBe(true);
       expect(asset.size).toBeGreaterThan(0);
     }
