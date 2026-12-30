@@ -181,7 +181,7 @@
 - [ ] Owner review of legal wording before production deployment (requires the owner's review and applicable legal advice).
 
 # Bookshop
-- [ ] Replace Bookshop class buttons with glass shelves, Library class covers, and the en.ujalanewsuk.com doors and arrow; verify entry, class links, sound and phone/desktop appearance.
+- [x] Replace Bookshop class buttons with glass shelves, Library class covers, and the supplied doors and arrow; entry and class navigation verified on desktop and phone. Audible playback remains a real-device check.
 - [x] Add Library-style glass shelves, category menus, book listings, details and bottom navigation from Nursery to Tertiary.
 - [x] Fix duplicated Bookshop class prefixes; nine focused tests pass. Desktop and 360px phone checks pass for class/category/details navigation, refresh, list/search state, dark theme and Library return; all 17 class menus show five categories. Publishing addresses are included; a full production export was not run.
 - [ ] Replace clearly labelled examples with real stock, covers and prices (waits on owner's catalog); sales remain unavailable.
@@ -254,3 +254,7 @@
 
 - [x] Remove the old welcome area, put classes first and retain the standalone Fresh Textbooks animation.
 - [x] Check desktop and phone class visibility, scrolling animation and original Readers carousel.
+
+# Bookshop entrance refinement
+
+- [x] Remove the red shelf background and move the heading below the shelves; doors fill the first screen edge to edge below the top bar. Desktop and 360×575 phone entry, all 17 classes, class navigation and preserved Readers carousel pass; 12 focused tests and build checks pass.

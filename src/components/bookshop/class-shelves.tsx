@@ -41,10 +41,6 @@ export function BookshopClassShelves() {
   };
   return <section id="class" className="bookshop-class-shelves" data-testid="bookshop-class-shelves" data-ready={ready} data-open={open} aria-labelledby="bookshop-class-title">
     <style>{styles}</style>
-    <div className="bookshop-shelf-heading">
-      <h1 id="bookshop-class-title">Which class are you buying for?</h1>
-      <Link to="/bookshop/shop" search={{ page: 1 }}>Browse everything</Link>
-    </div>
     <div className="bookshop-bookcase">
       {!settled && <div className={`bookshop-entrance${open ? ' is-open' : ''}`}>
         <Button variant="source" size="source" className="bookshop-gate bookshop-gate-left" aria-label="Open Bookshop left door" tabIndex={open ? -1 : 0} aria-hidden={open} onClick={openDoor} disabled={!ready}>
@@ -59,6 +55,7 @@ export function BookshopClassShelves() {
         </Button>
       </div>}
       <nav aria-label="Shop books by class" inert={!open}>
+        <p className="bookshop-shelf-instruction">Choose one class from the shelf to continue.</p>
         {[bookshopCompactShelves, bookshopWideShelves].map((rows, layout) => <div key={layout} className={`bookshop-shelf-layout ${layout === 0 ? 'bookshop-shelves-compact' : 'bookshop-shelves-wide'}`}>
           {rows.map((row, index) => <div className="bookshop-glass-row" key={index}>
             <div className="bookshop-class-covers">
@@ -70,6 +67,10 @@ export function BookshopClassShelves() {
           </div>)}
         </div>)}
       </nav>
+    </div>
+    <div className="bookshop-shelf-heading">
+      <h1 id="bookshop-class-title">Which class are you buying for?</h1>
+      <Link to="/bookshop/shop" search={{ page: 1 }}>Browse everything</Link>
     </div>
   </section>;
 }
