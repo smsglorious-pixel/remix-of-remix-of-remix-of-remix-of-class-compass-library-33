@@ -240,3 +240,7 @@
 - [x] Use six-item catalog spacing and one trailing ad for lists of up to six items.
 - [x] Mount the homepage ad on door opening; 70 focused tests and browser door/session checks pass, with a clean build.
 - [ ] Measure live ad delivery and earnings after deployment (requires production traffic and AdSense reporting).
+
+# Class resource category navigation
+- [x] Group Examinations and Holiday Packages with the other class resource categories and order the jump buttons in a grid.
+- [x] Verify all class destinations and category order across 17 class catalogs (19 tests); every jump scrolls correctly on Nursery, Primary, and Secondary pages at desktop and 360px phone sizes. Build checks pass.
